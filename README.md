@@ -1,0 +1,1 @@
+# CofreDev - Gerenciador Desktop
